@@ -27,6 +27,7 @@ Unlike a traditional rubber ducky that runs a fixed script from storage, this de
 - [OTA Updates](#ota-updates)
 - [Components & Partitions](#components--partitions)
 - [SDK Config](#sdkconfig-notes)
+- [Screenshots](#web-ui-screenshots)
 - [License](#license)
 
 ---
