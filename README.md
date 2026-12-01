@@ -61,6 +61,7 @@ Unlike a traditional rubber ducky that runs a fixed script from storage, this de
 | PCB (KiCAD)               | `hardware/pcb/` *(schematics and PCB)*       | <img src="images/urd_PCB.png" alt="PCB" />     |
 | 3D-printed case (STL/CAD) | `hardware/case/` *(CAD and STL files)*       | <img src="images/case_3d.png" alt="3D case" /> |
 
+![Back View](images/photo_2_2026-12-01_14-04-45.jpg)
 ![Schematic](images/urd_schematic.png)
 
 ## Features
