@@ -1,0 +1,15 @@
+# ESP-IDF / PlatformIO
+build/
+.pio/
+.vscode/
+managed_components/
+!sdkconfig.defaults
+*.old
+
+# Web app
+web-app/node_modules/
+web-app/dist/
+
+# OS / misc
+.DS_Store
+__pycache__/

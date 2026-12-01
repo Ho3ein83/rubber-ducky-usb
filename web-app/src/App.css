@@ -1,0 +1,193 @@
+:root {
+    --font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    --font-title: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    --text-rgb: var(--mui-palette-text-primaryChannel);
+    --paper-bg: var(--mui-palette-background-paper);
+    --paper-bg-rgb: var(--mui-palette-background-paperChannel);
+    --primary-rgb: var(--mui-palette-primary-mainChannel);
+    --primary: rgb(var(--primary-rgb));
+    --main-tint: #f5f7fb;
+    --main-tint-rgb: 245, 247, 251;
+    --bd: #2a2f38;
+    --key: #232831;
+    --mut: #8b93a1;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: var(--font-family), sans-serif;
+}
+
+body.dark {
+    --main-tint: #31293a;
+    --main-tint-rgb: 49 41 58;
+}
+
+body {
+    --sidebar-width: 300px;
+    --body-margin: 16px;
+    padding: 0;
+    margin: var(--body-margin);
+    --dot-color: rgba(var(--text-rgb) / .05);
+    --dot-size: 1px;
+    --dot-gap: 24px;
+
+    background-color: var(--mui-palette-background-default);
+    background-image: radial-gradient(
+            circle,
+            var(--dot-color) var(--dot-size),
+            transparent var(--dot-size)
+    );
+    background-size: var(--dot-gap) var(--dot-gap);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: bold !important;
+}
+
+h6 {
+    font-size: 16px !important;
+    letter-spacing: 1px !important;
+    text-transform: uppercase;
+}
+
+h6 + * {
+    opacity: 0.7;
+}
+
+.bg2 {
+    background: rgba(var(--text-rgb) / .05) !important;
+}
+
+.ic-card {
+    background: #232831 !important;
+    border-radius: 12px !important;
+    transition: background-color ease .2s;
+}
+.ic-card.active {
+    /*background: var(--primary) !important;*/
+    background-color: rgba(var(--primary-rgb) / .1) !important;
+    border-color: rgba(var(--primary-rgb) / .6) !important;
+}
+.ic-card svg {
+    width: 28px;
+    height: 28px;
+}
+
+.MuiCard-root, .MuiCardActionArea-root {
+    border: 1px solid var(--bd) !important;
+}
+
+/*.sidebar {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: var(--sidebar-width);
+    height: calc(100svh - var(--body-margin) * 2);
+    top: 0;
+    left: 0;
+    margin: var(--body-margin);
+    overflow-y: auto;
+}*/
+
+.content {
+    /*width: calc(100% - 300px);*/
+    width: 100%;
+    max-width: 1300px;
+    /*margin-left: calc(var(--sidebar-width) + var(--body-margin));*/
+    margin: auto;
+    max-height: calc(100svh - var(--body-margin) * 2);
+    overflow-y: auto;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.content::-webkit-scrollbar {
+    display: none;
+}
+
+.kb {
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+
+.kr {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 4px;
+    min-width: 640px;
+}
+
+.k {
+    position: relative;
+    flex: 1 1 0;
+    flex-grow: 1;
+    padding: 9px 0;
+    text-align: center;
+    font-size: 12px;
+    touch-action: manipulation;
+    background: var(--key) !important;
+    border: 2px solid var(--bd) !important;
+}
+
+.k.held {
+    background-color: var(--primary) !important;
+    border-color: transparent !important;
+}
+
+.k:hover {
+    border-color: var(--primary) !important;
+}
+
+.ka {
+    font-size: 11px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    margin: 4px 8px;
+    opacity: 0.3;
+}
+
+.kp {
+    padding-top: 14px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    margin: 4px 8px 0;
+    white-space: nowrap;
+}
+
+.pad {
+    --dot-color: rgba(var(--text-rgb) / .03);
+    height: 220px;
+    border: 1px solid var(--bd);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--mut);
+    background-color: var(--key);
+    background-image: radial-gradient(
+            circle,
+            var(--dot-color) var(--dot-size),
+            transparent var(--dot-size)
+    );
+    background-size: var(--dot-gap) var(--dot-gap);
+    overscroll-behavior: contain;
+    touch-action: none;
+    user-select: none;
+}
+
+.ellipsis {
+    width: calc(100% - 16px);
+    text-align: start;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /*display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    line-clamp: 1;
+    -webkit-line-clamp: 1;*/
+}
