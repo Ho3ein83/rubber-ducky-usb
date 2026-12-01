@@ -284,5 +284,4 @@ Everything else in the file reflects ESP-IDF's stock defaults for the `esp32-s3-
 ![Screenshot 2](images/screenshot_2.png)
 
 ## License
-
-*(placeholder — add a `LICENSE` file; MIT/Apache-2.0 are common choices for the firmware and web app, CERN-OHL or CC-BY-SA are common for the PCB/case hardware files)*
+Feel free to contribute, fork, modify, re-use or sell this project. Attribute is not required but appreciated.
