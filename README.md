@@ -278,6 +278,9 @@ Everything else in the file reflects ESP-IDF's stock defaults for the `esp32-s3-
 
 > If you ever want a smaller, more maintainable alternative to committing the full `sdkconfig.esp32-s3-devkitm-1`, generate a minimal diff-only file with `idf.py save-defconfig` (it will capture exactly the rows in the table above) and commit `sdkconfig.defaults` instead — see the `.gitignore` note in the earlier part of this conversation.
 
+## Web UI screenshots
+![Screenshot 1](images/screenshot_1.png)
+![Screenshot 2](images/screenshot_2.png)
 
 ## License
 
